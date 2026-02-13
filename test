@@ -1,0 +1,373 @@
+#EXTM3U
+#EXTINF:0,.red
+http://194.114.144.244:8001/play/paramountchannel
+#EXTINF:0,Animal Planet
+http://194.114.144.244:8001/play/animal
+#EXTINF:0,ID
+http://194.114.144.244:8001/play/id
+#EXTINF:0,MTV 00s
+http://194.114.144.244:8001/play/vh1
+#EXTINF:0,MTV 80s
+http://194.114.144.244:8001/play/mtv80
+#EXTINF:0,MTV 90s
+http://194.114.144.244:8001/play/mtv90
+#EXTINF:0,MTV Live HD
+http://194.114.144.244:8001/play/MTVLiveHD
+#EXTINF:0,Nick Junior
+http://194.114.144.244:8001/play/nickjrru
+#EXTINF:0,Nick Toons Global
+http://194.114.144.244:8001/play/a03k
+#EXTINF:0,Nickelodeon Global HD
+http://194.114.144.244:8001/play/a03l
+#EXTINF:0,Paramount Comedy Russia
+http://194.114.144.244:8001/play/paramountcomedy
+#EXTINF:0,Авто Плюс
+http://194.114.144.244:8001/play/avtoplus
+#EXTINF:0,Европа Плюс ТВ
+http://194.114.144.244:8001/play/a01f
+#EXTINF:0,ЖАРА
+http://194.114.144.244:8001/play/jara
+#EXTINF:0,ИНДИЙСКОЕ КИНО
+http://194.114.144.244:8001/play/india
+#EXTINF:0,КВН ТВ
+http://194.114.144.244:8001/play/a01y
+#EXTINF:0,КИНОКОМЕДИЯ
+http://194.114.144.244:8001/play/kinokomedia
+#EXTINF:0,КИНОМИКС
+http://194.114.144.244:8001/play/kinomix
+#EXTINF:0,КИНОСВИДАНИЕ
+http://194.114.144.244:8001/play/kinosvidanie
+#EXTINF:0,КИНОСЕМЬЯ
+http://194.114.144.244:8001/play/kinosemia
+#EXTINF:0,КИНОСЕРИЯ
+http://194.114.144.244:8001/play/kinoseria
+#EXTINF:0,КИНОХИТ
+http://194.114.144.244:8001/play/kinohit
+#EXTINF:0,Кухня ТВ
+http://194.114.144.244:8001/play/kuhnea
+#EXTINF:0,Ля-минор ТВ
+http://194.114.144.244:8001/play/laminor
+#EXTINF:0,МУЖСКОЕ КИНО
+http://194.114.144.244:8001/play/mujskoie
+#EXTINF:0,НАШЕ НОВОЕ КИНО
+http://194.114.144.244:8001/play/nashenovoie
+#EXTINF:0,РОДНОЕ КИНО
+http://194.114.144.244:8001/play/rodnoie
+#EXTINF:0,Сарафан
+http://194.114.144.244:8001/play/sarafan
+#EXTINF:0, R LIVE TV HD
+http://194.114.144.244:8002/play/a0xq
+#EXTINF:0,1TV HD
+http://194.114.144.244:8002/play/a119
+#EXTINF:0,7TV HD
+http://194.114.144.244:8002/play/a114
+#EXTINF:0,7tv
+http://194.114.144.244:8002/play/dtvhd
+#EXTINF:0,A7 HD
+http://194.114.144.244:8002/play/a0xf
+#EXTINF:0,A7 HD
+http://194.114.144.244:8002/play/a117
+#EXTINF:0,ACASA HD
+http://194.114.144.244:8002/play/a0xh
+#EXTINF:0,Agro TV Moldova
+http://194.114.144.244:8002/play/agrotv
+#EXTINF:0,Agro TV Moldova HD
+http://194.114.144.244:8002/play/a0xg
+#EXTINF:0,Axial TV HD
+http://194.114.144.244:8002/play/a11l
+#EXTINF:0,B1 TV HD
+http://194.114.144.244:8002/play/a101
+#EXTINF:0,CTC Mega
+http://194.114.144.244:8002/play/stsmega
+#EXTINF:0,Cinema
+http://194.114.144.244:8002/play/cinema
+#EXTINF:0,Cinema 1 HD
+http://194.114.144.244:8002/play/a0sq
+#EXTINF:0,Cinema 1 HD
+http://194.114.144.244:8002/play/a0xv
+#EXTINF:0,Discovery Channel
+http://194.114.144.244:8002/play/a0yd
+#EXTINF:0,ELITA TV (Rezina)
+http://194.114.144.244:8002/play/a11b
+#EXTINF:0,Euronews Romania HD
+http://194.114.144.244:8002/play/euronewsro
+#EXTINF:0,Euronews Romania HD
+http://194.114.144.244:8002/play/a0xa
+#EXTINF:0,Europa Plus TV HD
+http://194.114.144.244:8002/play/a0yl
+#EXTINF:0,Eurosport 1
+http://194.114.144.244:8002/play/a0yc
+#EXTINF:0,FREEDOM
+http://194.114.144.244:8002/play/a0zt
+#EXTINF:0,GLOBAL 24 HD
+http://194.114.144.244:8002/play/a0xx
+#EXTINF:0,GRT HD
+http://194.114.144.244:8002/play/a0xw
+#EXTINF:0,Gurinel TV
+http://194.114.144.244:8002/play/a0sk
+#EXTINF:0,Gurinel TV HD
+http://194.114.144.244:8002/play/a0y2
+#EXTINF:0,HIT FM HD
+http://194.114.144.244:8002/play/a11j
+#EXTINF:0,HIT FM HD
+http://194.114.144.244:8002/play/a11p
+#EXTINF:0,Iнтер+ HD
+http://194.114.144.244:8002/play/a0zs
+#EXTINF:0,Jurnal TV
+http://194.114.144.244:8002/play/a0rx
+#EXTINF:0,Jurnal TV HD
+http://194.114.144.244:8002/play/a0xr
+#EXTINF:0,Jurnal TV HD
+http://194.114.144.244:8002/play/jurnaltvhd
+#EXTINF:0,Kanal D
+http://194.114.144.244:8002/play/kanald
+#EXTINF:0,Kvartal TV
+http://194.114.144.244:8002/play/kvartaltv
+#EXTINF:0,Moldova 1 HD
+http://194.114.144.244:8002/play/a0xm
+#EXTINF:0,Moldova 1 HD
+http://194.114.144.244:8002/play/m1
+#EXTINF:0,Moldova 2
+http://194.114.144.244:8002/play/m2
+#EXTINF:0,N4
+http://194.114.144.244:8002/play/n4hd
+#EXTINF:0,National 24 Plus
+http://194.114.144.244:8002/play/n24
+#EXTINF:0,National 24 Plus
+http://194.114.144.244:8002/play/a11g
+#EXTINF:0,National TV
+http://194.114.144.244:8002/play/nationaltv
+#EXTINF:0,Next TV HD
+http://194.114.144.244:8002/play/a11m
+#EXTINF:0,Next TV HD
+http://194.114.144.244:8002/play/a11q
+#EXTINF:0,Noroc TV HD
+http://194.114.144.244:8002/play/a0yn
+#EXTINF:0,One TV HD
+http://194.114.144.244:8002/play/a111
+#EXTINF:0,PRO TV Chisinau
+http://194.114.144.244:8002/play/protv
+#EXTINF:0,PRO TV Chisinau HD
+http://194.114.144.244:8002/play/a0xs
+#EXTINF:0,Premiera
+http://194.114.144.244:8002/play/premiera
+#EXTINF:0,Prima TV Moldova HD
+http://194.114.144.244:8002/play/a11n
+#EXTINF:0,Privesc.eu HD
+http://194.114.144.244:8002/play/a113
+#EXTINF:0,Pro TV Chisinau HD
+http://194.114.144.244:8002/play/protvhd
+#EXTINF:0,RTR Moldova
+http://194.114.144.244:8002/play/a0s2
+#EXTINF:0,Ren Moldova
+http://194.114.144.244:8002/play/renmd
+#EXTINF:0,Sport 1
+http://194.114.144.244:8002/play/sport1
+#EXTINF:0,Star TV HD
+http://194.114.144.244:8002/play/a112
+#EXTINF:0,Studio-L HD
+http://194.114.144.244:8002/play/a0yp
+#EXTINF:0,THT / Exclusiv TV
+http://194.114.144.244:8002/play/tntexclusiv
+#EXTINF:0,TLC HD
+http://194.114.144.244:8002/play/a0yh
+#EXTINF:0,TV 1000 Action HD
+http://194.114.144.244:8002/play/tv1000a
+#EXTINF:0,TV 1000 RU
+http://194.114.144.244:8002/play/tv1000
+#EXTINF:0,TV 8
+http://194.114.144.244:8002/play/a0rz
+#EXTINF:0,TV 8 HD
+http://194.114.144.244:8002/play/tv8hd
+#EXTINF:0,TV 8 HD
+http://194.114.144.244:8002/play/a0xt
+#EXTINF:0,TV5 Monde Europe
+http://194.114.144.244:8002/play/tv5monde
+#EXTINF:0,TV9 HD
+http://194.114.144.244:8002/play/a118
+#EXTINF:0,TVC 21
+http://194.114.144.244:8002/play/a0xi
+#EXTINF:0,TVC 21
+http://194.114.144.244:8002/play/tvc21
+#EXTINF:0,TVR Moldova
+http://194.114.144.244:8002/play/tvrmd
+#EXTINF:0,TVR Moldova
+http://194.114.144.244:8002/play/a0xk
+#EXTINF:0,Tezaur TV HD
+http://194.114.144.244:8002/play/tezaur
+#EXTINF:0,Tezaur TV HD 
+http://194.114.144.244:8002/play/a0t4
+#EXTINF:0,Tezaur TV HD  (ip-fluss)
+http://194.114.144.244:8002/play/a0wi
+#EXTINF:0,Travel Mix 4K
+http://194.114.144.244:8002/play/a0x9
+#EXTINF:0,Vocea Basarabiei HD
+http://194.114.144.244:8002/play/a0yo
+#EXTINF:0,WE SPORT TV HD
+http://194.114.144.244:8002/play/a0z3
+#EXTINF:0,Zee TV
+http://194.114.144.244:8002/play/a0sr
+#EXTINF:0,rlive
+http://194.114.144.244:8002/play/rlive
+#EXTINF:0,viju Explore HD
+http://194.114.144.244:8002/play/a0yg
+#EXTINF:0,viju History HD
+http://194.114.144.244:8002/play/a0yf
+#EXTINF:0,viju TV1000 HD
+http://194.114.144.244:8002/play/a0y5
+#EXTINF:0,viju TV1000 action HD
+http://194.114.144.244:8002/play/a0y6
+#EXTINF:0,viju TV1000 новелла HD
+http://194.114.144.244:8002/play/a10z
+#EXTINF:0,viju TV1000 русское HD
+http://194.114.144.244:8002/play/a0y7
+#EXTINF:0,Детский Мир HD
+http://194.114.144.244:8002/play/a0y3
+#EXTINF:0,Живая Планета
+http://194.114.144.244:8002/play/a11h
+#EXTINF:0,Индия
+http://194.114.144.244:8002/play/a0y9
+#EXTINF:0,Кинопремьера HD
+http://194.114.144.244:8002/play/a0ul
+#EXTINF:0,Мульт HD
+http://194.114.144.244:8002/play/a0y4
+#EXTINF:0,Наше Новое Кино 
+http://194.114.144.244:8002/play/a11o
+#EXTINF:0,Родное Кино 
+http://194.114.144.244:8002/play/a0ya
+#EXTINF:0,Сарафан
+http://194.114.144.244:8002/play/a0yi
+#EXTINF:0,MTV Europe
+http://194.114.144.244:8003/play/a0tx
+#EXTINF:0,Nick Jr Romania
+http://194.114.144.244:8003/play/nickjr
+#EXTINF:0,Nick Junior Global RU
+http://194.114.144.244:8003/play/a0u6
+#EXTINF:0,Nickelodeon Czech Ukr
+http://194.114.144.244:8003/play/a0ua
+#EXTINF:0,Nickelodeon Europe
+http://194.114.144.244:8003/play/a0u5
+#EXTINF:0,Nickelodeon Europe RU
+http://194.114.144.244:8003/play/a0ue
+#EXTINF:0,Nickelodeon Romania RO
+http://194.114.144.244:8003/play/nickelodeonro
+#EXTINF:0,Nickelodeon Romania RU
+http://194.114.144.244:8003/play/nickelodeonru
+#EXTINF:0,Nicktoons
+http://194.114.144.244:8003/play/a0u4
+#EXTINF:0,Nicktoons RU
+http://194.114.144.244:8003/play/a0uf
+#EXTINF:0,Nicktoons Romania
+http://194.114.144.244:8003/play/nicktoons
+#EXTINF:0,Viasat History
+http://194.114.144.244:8003/play/viasathistory
+#EXTINF:0,CredoTV
+http://194.114.144.244:8004/play/credotv
+#EXTINF:0,CurrentTime
+http://194.114.144.244:8004/play/currenttime
+#EXTINF:0,DTV-Radu
+http://194.114.144.244:8004/play/dtvr
+#EXTINF:0,GMG - A7 HD
+http://194.114.144.244:8004/play/a7hd
+#EXTINF:0,GMG - Gagsnetwork
+http://194.114.144.244:8004/play/gagsnetwork
+#EXTINF:0,ORHEITVHD-IP
+http://194.114.144.244:8004/play/orheitvhdip
+#EXTINF:0,Orizont TV RO
+http://194.114.144.244:8004/play/orizonttvro
+#EXTINF:0,REN TV
+http://194.114.144.244:8004/play/rentv
+#EXTINF:0,Realitatea Plus
+http://194.114.144.244:8004/play/realitatearo
+#EXTINF:0,Speranta TV
+http://194.114.144.244:8004/play/speranta
+#EXTINF:0,Sport1
+http://194.114.144.244:8004/play/sport1r
+#EXTINF:0,Sport2
+http://194.114.144.244:8004/play/sport2
+#EXTINF:0,TeleMoldova+
+http://194.114.144.244:8004/play/telemd
+#EXTINF:0,glazami turista
+http://194.114.144.244:8004/play/glazamiturista
+#EXTINF:0,ip-FR24-Arabic
+http://194.114.144.244:8004/play/fr24ar
+#EXTINF:0,ip-FR24-French
+http://194.114.144.244:8004/play/fr24fr
+#EXTINF:0,ip-FR24-Spanish
+http://194.114.144.244:8004/play/fr24sp
+#EXTINF:0,jivaia priroda
+http://194.114.144.244:8004/play/jivaiapriroda
+#EXTINF:0,s.Матчь! Планета
+http://194.114.144.244:8004/play/matchplaneta
+#EXTINF:0,tvrt2
+http://194.114.144.244:8004/play/tvrt2
+#EXTINF:0,wesport
+http://194.114.144.244:8004/play/wesport
+#EXTINF:0,.Red HD
+http://194.114.144.244:8006/play/red
+#EXTINF:0,Авто 24
+http://194.114.144.244:8006/play/a016
+#EXTINF:0,Жара
+http://194.114.144.244:8006/play/jara
+#EXTINF:0,Живая Планета
+http://194.114.144.244:8006/play/aliveplanet
+#EXTINF:0,КИНОСВИДАНИЕ
+http://194.114.144.244:8006/play/kinosvidanie
+#EXTINF:0,Кинохит HD
+http://194.114.144.244:8006/play/kinohit
+#EXTINF:0,МУЖСКОЕ КИНО
+http://194.114.144.244:8006/play/mujskoie
+#EXTINF:0,Мама
+http://194.114.144.244:8006/play/mama
+#EXTINF:0,Мосфильм. Золотая коллекция
+http://194.114.144.244:8006/play/mosfilm
+#EXTINF:0,Моя Планета
+http://194.114.144.244:8006/play/moiaplaneta
+#EXTINF:0,Моя планета HD
+http://194.114.144.244:8006/play/moiaplaneta-hd
+#EXTINF:0,Мульт
+http://194.114.144.244:8006/play/mulit
+#EXTINF:0,Мультиландия
+http://194.114.144.244:8006/play/multilandia
+#EXTINF:0,Наука
+http://194.114.144.244:8006/play/nauka
+#EXTINF:0,Наука HD
+http://194.114.144.244:8006/play/nauka-hd
+#EXTINF:0,Родное кино
+http://194.114.144.244:8006/play/rodnoie
+#EXTINF:0,Русская ночь
+http://194.114.144.244:8006/play/rusnight
+#EXTINF:0,Сарафан
+http://194.114.144.244:8006/play/sarafan
+#EXTINF:0,Синема
+http://194.114.144.244:8006/play/cinema
+#EXTINF:0,Синема HD
+http://194.114.144.244:8006/play/cinema-hd
+#EXTINF:0,ТНТ (+4)
+http://194.114.144.244:8006/play/a014
+#EXTINF:0,Шансон ТВ
+http://194.114.144.244:8006/play/shanson
+#EXTINF:0,1+1 International
+http://194.114.144.244:8007/play/1plus1
+#EXTINF:0,1+1 Ukraine
+http://194.114.144.244:8007/play/1plus1ukr
+#EXTINF:0,BBC English (Europe)
+http://194.114.144.244:8007/play/a035
+#EXTINF:0,DIM TV
+http://194.114.144.244:8007/play/dim
+#EXTINF:0,DW English HD
+http://194.114.144.244:8007/play/DWEnglishHD
+#EXTINF:0,Euronews Russian
+http://194.114.144.244:8007/play/euronewsru
+#EXTINF:0,France 24 HD (en Francais)
+http://194.114.144.244:8007/play/france24hdfr
+#EXTINF:0,France 24 HD (in English)
+http://194.114.144.244:8007/play/france24hden
+#EXTINF:0,RFI Chisinau
+http://194.114.144.244:8007/play/a036
+#EXTINF:0,TRT Arabi HD
+http://194.114.144.244:8007/play/trta
+#EXTINF:0,TRT World HD
+http://194.114.144.244:8007/play/trtw
+#EXTINF:0,TV5MONDE EUROPE
+http://194.114.144.244:8007/play/tv5europe
